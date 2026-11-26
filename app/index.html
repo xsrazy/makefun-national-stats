@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia in numbers: population, economy, health and education, with real published figures, charts and sources.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="home">
+<header class="topbar">
+  <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+  <span class="tagline">Indonesia in numbers</span>
+  <nav class="mainnav" aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">National statistics · Indonesia</div>
+    <h1>Indonesia in numbers</h1>
+    <p>One place to look up the figures that describe a country of 281 million
+    people across 17,000 islands: how many people live here, what the economy
+    produces, how long people live and how far they get in school. Every figure
+    carries its year and its source.</p>
+    <p class="updated">Figures updated November 2026 · Latest data year: 2024 · Sources: BPS, World Bank, UN</p>
+  </section>
+
+  <section class="kpis" aria-label="Key figures">
+    <div class="kpi"><div class="label">Population</div><div class="value">281.6m</div><div class="note">mid-year estimate, 2024 (BPS)</div></div>
+    <div class="kpi"><div class="label">GDP</div><div class="value">Rp 22,139tn</div><div class="note">nominal, 2024 (BPS) · ≈ US$1.40tn</div></div>
+    <div class="kpi"><div class="label">GDP per capita</div><div class="value">US$4,960</div><div class="note">current US$, 2024 (World Bank, approx.)</div></div>
+    <div class="kpi"><div class="label">Life expectancy</div><div class="value">74.1 yrs</div><div class="note">at birth, 2024 (BPS, approx.)</div></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>Population, 2015–2024</h2>
+      <figure class="chart"><div id="chart-pop"></div>
+      <figcaption>Population in millions, mid-year estimates. Indonesia added about 26 million people in a decade. Source: BPS / UN.</figcaption></figure>
+      <p><a href="population.html">Explore population by age and province →</a></p>
+    </section>
+    <section class="card">
+      <h2>Real GDP growth</h2>
+      <figure class="chart"><div id="chart-gdp"></div>
+      <figcaption>Percent change in real GDP per year. The 2020 dip is the COVID-19 contraction. Source: BPS.</figcaption></figure>
+      <p><a href="economy.html">Explore the economy →</a></p>
+    </section>
+  </div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>What the economy makes</h2>
+      <figure class="chart"><div id="chart-sectors"></div>
+      <figcaption>Share of GDP by sector, 2024 (approx.). Manufacturing is the largest single sector, at about one fifth of GDP. Source: BPS.</figcaption></figure>
+    </section>
+    <section class="card">
+      <h2>At a glance, 2024</h2>
+      <table class="data">
+        <thead><tr><th>Indicator</th><th class="num">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Inflation (consumer prices)</td><td class="num">1.57%</td></tr>
+          <tr><td>Unemployment rate (Aug)</td><td class="num">4.76%</td></tr>
+          <tr><td>Poverty rate (Sep)</td><td class="num">8.57%</td></tr>
+          <tr><td>Adult literacy (15+)</td><td class="num">96.5%</td></tr>
+          <tr><td>Goods exports</td><td class="num">US$264.7bn</td></tr>
+          <tr><td>Goods imports</td><td class="num">US$233.7bn</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Sources: BPS and World Bank. See <a href="sources.html">Sources &amp; method</a> for definitions.</p>
+    </section>
+  </div>
+
+  <h2>Explore the statistics</h2>
+  <div class="explore">
+    <a href="population.html"><div class="ico">👥</div><h3>Population</h3><p>Growth, age structure and all 38 provinces, sortable and filterable.</p></a>
+    <a href="economy.html"><div class="ico">📈</div><h3>Economy</h3><p>GDP growth, income per person, sectors, trade, inflation and jobs.</p></a>
+    <a href="health.html"><div class="ico">❤️</div><h3>Health</h3><p>Life expectancy, child stunting, hospitals and health spending.</p></a>
+    <a href="education.html"><div class="ico">🎓</div><h3>Education</h3><p>Literacy, years of schooling and enrolment from primary to university.</p></a>
+    <a href="regions.html"><div class="ico">🗺️</div><h3>Regions</h3><p>Search every province, compare populations and open a province profile.</p></a>
+    <a href="sources.html"><div class="ico">📚</div><h3>Sources</h3><p>Where every number comes from, how it is rounded and what it means.</p></a>
+  </div>
+
+  <div class="callout">
+    <strong>How to read this site.</strong> Figures are rounded to the precision
+    their publishers use, and every chart names its source and year. Where a
+    figure is an estimate, the page says so. Nothing here is invented:
+    if a number is not published, the page does not show it.
+  </div>
+</main>
+
+<footer class="site">
+  <p><strong>NusaStat</strong> — an independent, original statistics guide to Indonesia.
+  Figures: BPS (Statistics Indonesia), World Bank, United Nations. See <a href="sources.html">Sources &amp; method</a>.</p>
+  <p>Built as a static site; it works offline from its own files. No tracking, no cookies, no network requests.</p>
+</footer>
+</body>
+</html>

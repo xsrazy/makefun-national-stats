@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — NusaStat</title>
+<meta name="description" content="Indonesia's population: growth 2015–2024, age structure, and all 38 provinces.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="population">
+<header class="topbar">
+  <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+  <span class="tagline">Indonesia in numbers</span>
+  <nav class="mainnav" aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="index.html">Overview</a> › Population</p>
+  <h1>Population</h1>
+  <p class="lede">Indonesia is the world's fourth most populous country. About
+  281.6 million people lived here in 2024, up from 255.5 million in 2015 —
+  growth of roughly 0.9% a year, slowing as families have fewer children.</p>
+
+  <section class="kpis" aria-label="Key population figures">
+    <div class="kpi"><div class="label">Population, 2024</div><div class="value">281.6m</div><div class="note">mid-year estimate (BPS)</div></div>
+    <div class="kpi"><div class="label">Growth, 2023–24</div><div class="value">0.79%</div><div class="note">per year, slowing (BPS, approx.)</div></div>
+    <div class="kpi"><div class="label">Median age</div><div class="value">≈ 30 yrs</div><div class="note">a young population (UN, approx.)</div></div>
+    <div class="kpi"><div class="label">On Java</div><div class="value">56%</div><div class="note">of all Indonesians live on Java (approx.)</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Population growth, 2015–2024</h2>
+    <figure class="chart"><div id="chart-pop-full"></div>
+    <figcaption>Population in millions, mid-year estimates. The 2020 figure is the census count of 270.2 million. Sources: BPS, UN World Population Prospects.</figcaption></figure>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>Age structure, 2024</h2>
+      <figure class="chart"><div id="chart-age"></div>
+      <figcaption>Share of the population by age group. Two in three Indonesians are of working age (15–64). Source: BPS, approx.</figcaption></figure>
+      <p>With a median age near 30, Indonesia is in its demographic dividend:
+      the working-age share is at its peak, and the share over 65 is still
+      only about 7% — but it is rising, and will shape pensions and health
+      spending in the decades ahead.</p>
+    </section>
+    <section class="card">
+      <h2>Largest provinces, 2024</h2>
+      <figure class="chart"><div id="chart-top10"></div>
+      <figcaption>Population in millions, approx. West Java alone holds more people than most countries. Source: BPS mid-year estimates.</figcaption></figure>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>All 38 provinces</h2>
+    <p>Filter by island group, or click a column heading to sort the table.</p>
+    <div class="controls" role="group" aria-label="Filter by island group">
+      <button class="chip on" data-island="All">All islands</button>
+      <button class="chip" data-island="Java">Java</button>
+      <button class="chip" data-island="Sumatra">Sumatra</button>
+      <button class="chip" data-island="Kalimantan">Kalimantan</button>
+      <button class="chip" data-island="Sulawesi">Sulawesi</button>
+      <button class="chip" data-island="Nusa Tenggara">Nusa Tenggara</button>
+      <button class="chip" data-island="Bali">Bali</button>
+      <button class="chip" data-island="Maluku &amp; Papua">Maluku &amp; Papua</button>
+    </div>
+    <p class="small" id="prov-count">38 of 38 provinces shown — total population 281.6 million (approx., 2024).</p>
+    <div class="tablewrap">
+      <table class="data sortable">
+        <thead><tr>
+          <th><button type="button">Province</button></th>
+          <th><button type="button">Island group</button></th>
+          <th class="num" data-type="num"><button type="button">Population (m)</button></th>
+          <th class="num" data-type="num"><button type="button">Share</button></th>
+        </tr></thead>
+        <tbody id="prov-body"></tbody>
+      </table>
+    </div>
+    <p class="small">Population in millions, BPS mid-year estimates 2024, rounded to one decimal. Shares are of the national total. See <a href="regions.html">Regions</a> to search provinces and open a profile.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <p><strong>NusaStat</strong> — an independent, original statistics guide to Indonesia.
+  Figures: BPS (Statistics Indonesia), World Bank, United Nations. See <a href="sources.html">Sources &amp; method</a>.</p>
+</footer>
+</body>
+</html>

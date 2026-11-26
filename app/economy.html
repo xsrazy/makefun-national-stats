@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — NusaStat</title>
+<meta name="description" content="Indonesia's economy: GDP growth, GDP per capita, sectors, trade, inflation and unemployment.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="economy">
+<header class="topbar">
+  <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+  <span class="tagline">Indonesia in numbers</span>
+  <nav class="mainnav" aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="index.html">Overview</a> › Economy</p>
+  <h1>Economy</h1>
+  <p class="lede">Indonesia has Southeast Asia's largest economy: nominal GDP of
+  Rp 22,139 trillion in 2024 — about US$1.40 trillion — growing at about 5%
+  a year in real terms for most of the last decade.</p>
+
+  <section class="kpis" aria-label="Key economic figures">
+    <div class="kpi"><div class="label">Nominal GDP, 2024</div><div class="value">Rp 22,139tn</div><div class="note">≈ US$1.40 trillion (BPS)</div></div>
+    <div class="kpi"><div class="label">Real growth, 2024</div><div class="value">5.0%</div><div class="note">per year (BPS)</div></div>
+    <div class="kpi"><div class="label">GDP per capita, 2024</div><div class="value">US$4,960</div><div class="note">current US$ (World Bank, approx.)</div></div>
+    <div class="kpi"><div class="label">Inflation, 2024</div><div class="value">1.57%</div><div class="note">consumer prices (BPS)</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Growth and income</h2>
+    <div class="tabs" id="econ-tabs" role="group" aria-label="Choose series">
+      <button class="tab on" data-view="growth" type="button">GDP growth (%)</button>
+      <button class="tab" data-view="pc" type="button">GDP per capita (US$)</button>
+    </div>
+    <figure class="chart"><div id="chart-econ"></div>
+    <figcaption id="econ-caption">Real GDP growth, percent per year. The 2020 dip is the COVID-19 contraction; growth returned to about 5% a year after. Source: BPS.</figcaption></figure>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>What the economy makes</h2>
+      <figure class="chart"><div id="chart-sectors-econ"></div>
+      <figcaption>Share of GDP by sector, 2024 (approx.). Manufacturing leads at about 19%, ahead of trade at 13% and agriculture at 12%. Source: BPS.</figcaption></figure>
+    </section>
+    <section class="card">
+      <h2>Jobs, prices and trade</h2>
+      <table class="data">
+        <thead><tr><th>Indicator</th><th class="num">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Unemployment rate (Aug 2024)</td><td class="num">4.76%</td></tr>
+          <tr><td>Poverty rate (Sep 2024)</td><td class="num">8.57%</td></tr>
+          <tr><td>Consumer inflation (2024)</td><td class="num">1.57%</td></tr>
+          <tr><td>Goods exports (2024)</td><td class="num">US$264.7bn</td></tr>
+          <tr><td>Goods imports (2024)</td><td class="num">US$233.7bn</td></tr>
+          <tr><td>Trade balance (2024)</td><td class="num">+US$31.0bn</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Sources: BPS. Poverty is the share of people below the national poverty line; unemployment is the open unemployment rate.</p>
+      <div class="callout">
+        <strong>Reading the trade surplus.</strong> Indonesia has run a goods
+        trade surplus every year since 2020, driven by coal, palm oil, nickel
+        and other commodities — which also makes export earnings swing with
+        world commodity prices.
+      </div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>How the numbers fit together</h2>
+    <p>Growth near 5% a year with inflation under 2% in 2024 is the combination
+    policymakers aim for: output expanding steadily while prices stay calm.
+    The labour market tells the other half of the story — unemployment below
+    5% and a poverty rate under 9%, both down from the pandemic years, though
+    most new jobs are still informal, outside the registered wage economy.</p>
+    <p><a href="sources.html">Sources &amp; method →</a></p>
+  </section>
+</main>
+
+<footer class="site">
+  <p><strong>NusaStat</strong> — an independent, original statistics guide to Indonesia.
+  Figures: BPS (Statistics Indonesia), World Bank, United Nations. See <a href="sources.html">Sources &amp; method</a>.</p>
+</footer>
+</body>
+</html>

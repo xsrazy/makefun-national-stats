@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education — NusaStat</title>
+<meta name="description" content="Education in Indonesia: literacy, years of schooling and enrolment by level.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="education">
+<header class="topbar">
+  <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+  <span class="tagline">Indonesia in numbers</span>
+  <nav class="mainnav" aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="index.html">Overview</a> › Education</p>
+  <h1>Education</h1>
+  <p class="lede">Nearly every Indonesian child starts school, and about 96.5% of
+  adults can read and write. The gap now is not starting school — it is
+  staying in: enrolment falls sharply after junior secondary.</p>
+
+  <section class="kpis" aria-label="Key education figures">
+    <div class="kpi"><div class="label">Adult literacy, 2024</div><div class="value">96.5%</div><div class="note">age 15+ (BPS, approx.)</div></div>
+    <div class="kpi"><div class="label">Mean schooling, 2024</div><div class="value">9.1 yrs</div><div class="note">age 25+ (BPS, approx.)</div></div>
+    <div class="kpi"><div class="label">Primary enrolment</div><div class="value">97.8%</div><div class="note">net rate, 2023 (BPS, approx.)</div></div>
+    <div class="kpi"><div class="label">Higher-ed enrolment</div><div class="value">31.5%</div><div class="note">net rate, 2023 (BPS, approx.)</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Literacy and schooling</h2>
+    <div class="tabs" id="edu-tabs" role="group" aria-label="Choose series">
+      <button class="tab on" data-view="literacy" type="button">Adult literacy (%)</button>
+      <button class="tab" data-view="schooling" type="button">Mean years of schooling</button>
+    </div>
+    <figure class="chart"><div id="chart-edu"></div>
+    <figcaption id="edu-caption">Adult literacy (age 15+), percent. About 96.5% of adults could read and write in 2024. Source: BPS, approx.</figcaption></figure>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>Enrolment falls with each level</h2>
+      <figure class="chart"><div id="chart-enrol"></div>
+      <figcaption>Net enrolment rate by level, percent, 2023. Source: BPS, approx.</figcaption></figure>
+      <p>Almost all children are in primary school, but only about two in
+      three reach senior secondary, and fewer than one in three go on to
+      higher education. Cost, distance and the need to work explain most
+      drop-outs.</p>
+    </section>
+    <section class="card">
+      <h2>The system in numbers</h2>
+      <table class="data">
+        <thead><tr><th>Indicator</th><th class="num">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Schools (all levels)</td><td class="num">≈ 400,000</td></tr>
+          <tr><td>Students (all levels)</td><td class="num">≈ 55 million</td></tr>
+          <tr><td>Teachers</td><td class="num">≈ 3.3 million</td></tr>
+          <tr><td>Universities &amp; colleges</td><td class="num">≈ 4,500</td></tr>
+          <tr><td>Education budget share</td><td class="num">20% of state budget</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Figures are rounded published totals, latest available year (2022–2024), from BPS and the Ministry of Education. The 20% budget share is mandated by the constitution.</p>
+      <div class="callout">
+        <strong>Why 9.1 years matters.</strong> Mean schooling of 9.1 years
+        means the average adult finished junior secondary but not senior
+        secondary. Raising it by one year is the single clearest lever for
+        higher wages and productivity.
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <p><strong>NusaStat</strong> — an independent, original statistics guide to Indonesia.
+  Figures: BPS (Statistics Indonesia), World Bank, United Nations. See <a href="sources.html">Sources &amp; method</a>.</p>
+</footer>
+</body>
+</html>

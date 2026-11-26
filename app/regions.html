@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — NusaStat</title>
+<meta name="description" content="Explore all 38 Indonesian provinces: search, filter by island, sort, and open a province profile.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="regions">
+<header class="topbar">
+  <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+  <span class="tagline">Indonesia in numbers</span>
+  <nav class="mainnav" aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="index.html">Overview</a> › Regions</p>
+  <h1>Regions: all 38 provinces</h1>
+  <p class="lede">Indonesia has 38 provinces across seven island groups, from Aceh
+  in the west to South Papua in the east. Search for a province, filter by
+  island, sort the table, or click a row to open its profile.</p>
+
+  <section class="card">
+    <div class="controls">
+      <label for="prov-search" class="small">Search provinces</label>
+      <input class="search" id="prov-search" type="search" placeholder="Type a province name, e.g. Bali" autocomplete="off">
+    </div>
+    <div class="controls" role="group" aria-label="Filter by island group">
+      <button class="chip on" data-island-filter="All" type="button">All islands</button>
+      <button class="chip" data-island-filter="Java" type="button">Java</button>
+      <button class="chip" data-island-filter="Sumatra" type="button">Sumatra</button>
+      <button class="chip" data-island-filter="Kalimantan" type="button">Kalimantan</button>
+      <button class="chip" data-island-filter="Sulawesi" type="button">Sulawesi</button>
+      <button class="chip" data-island-filter="Nusa Tenggara" type="button">Nusa Tenggara</button>
+      <button class="chip" data-island-filter="Bali" type="button">Bali</button>
+      <button class="chip" data-island-filter="Maluku &amp; Papua" type="button">Maluku &amp; Papua</button>
+    </div>
+    <p class="small" id="regions-count">38 provinces shown.</p>
+    <div class="tablewrap">
+      <table class="data sortable">
+        <thead><tr>
+          <th><button type="button">Province</button></th>
+          <th><button type="button">Island group</button></th>
+          <th class="num" data-type="num"><button type="button">Population (m)</button></th>
+          <th class="num" data-type="num"><button type="button">Share</button></th>
+        </tr></thead>
+        <tbody id="regions-body"></tbody>
+      </table>
+    </div>
+    <div class="detail" id="prov-detail" hidden></div>
+    <p class="small">Population in millions, BPS mid-year estimates 2024, rounded to one decimal. Click a row for a province profile.</p>
+  </section>
+
+  <section class="card">
+    <h2>The shape of the country</h2>
+    <p>Java holds about 56% of Indonesians on about 7% of the land — the
+    densest large island on earth. Sumatra holds about a fifth of the
+    population; Kalimantan, Sulawesi, the Nusa Tenggara islands, Bali, Maluku
+    and Papua share the rest across a far larger, emptier area. That imbalance
+    is why so many national statistics — from poverty to hospital beds — look
+    different once they are broken down by province.</p>
+    <p><a href="population.html">Back to the population page →</a></p>
+  </section>
+</main>
+
+<footer class="site">
+  <p><strong>NusaStat</strong> — an independent, original statistics guide to Indonesia.
+  Figures: BPS (Statistics Indonesia), World Bank, United Nations. See <a href="sources.html">Sources &amp; method</a>.</p>
+</footer>
+</body>
+</html>
